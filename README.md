@@ -39,6 +39,21 @@ Computer Vision  →  Deep Learning  →  ROS 2  →  Robotics  →  Perception
 
 ---
 
+## Projects
+
+### [CalibraX — LiDAR ↔ Camera Extrinsic Calibration](https://github.com/kimiko-11/CalibraX-)
+
+<a href="https://github.com/kimiko-11/CalibraX-">
+  <img src="assets/images/calibrax-thumbnail.svg" alt="CalibraX: an interactive LiDAR-to-camera calibration playground" width="100%" />
+</a>
+
+An interactive Streamlit playground for learning how LiDAR and camera coordinate frames align. Explore six extrinsic errors, watch 3D points move across an image, and recover alignment from synthetic correspondences.
+
+**Built with:** Python · Streamlit · NumPy · SciPy · Plotly<br>
+[Open the simulator](https://calibraxdiy.streamlit.app/) · [View the source](https://github.com/kimiko-11/CalibraX-)
+
+---
+
 ## Tech Stack
 
 **Languages:**  
