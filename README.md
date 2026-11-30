@@ -37,39 +37,20 @@ I’m exploring computer vision, ROS 2, sensor fusion, and edge AI through hands
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kimiko-11/AeroSense"><img src="assets/images/projects/aerosense.png" alt="AeroSense Arduino robot with ultrasonic obstacle sensor" width="100%" /></a>
-      <h3><a href="https://github.com/kimiko-11/AeroSense">AeroSense</a></h3>
-      <p><strong>Obstacle avoidance and environmental monitoring on an Arduino/ESP8266 robot.</strong></p>
+    <td width="33%" valign="top">
+      <a href="https://github.com/kimiko-11/CalibraX-"><img src="assets/images/calibrax-thumbnail.png" alt="CalibraX LiDAR-camera calibration simulator" width="100%" /></a>
+      <h3><a href="https://github.com/kimiko-11/CalibraX-">CalibraX</a></h3>
+      <p><strong>Interactive LiDAR-camera extrinsic calibration playground.</strong></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kimiko-11/OCR-Based-Document-Understanding-System"><img src="assets/images/projects/ocr-document-understanding.svg" alt="Receipt OCR pipeline converting document text into structured fields" width="100%" /></a>
-      <h3><a href="https://github.com/kimiko-11/OCR-Based-Document-Understanding-System">OCR Document Understanding</a></h3>
-      <p><strong>Extracts structured information from receipts with computer vision and OCR.</strong></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kimiko-11/Monocular-depth-object-perception"><img src="assets/images/projects/depth-aware-perception.svg" alt="YOLO object detections paired with a relative depth map" width="100%" /></a>
-      <h3><a href="https://github.com/kimiko-11/Monocular-depth-object-perception">Monocular Depth Perception</a></h3>
-      <p><strong>Fuses YOLOv8 detections and MiDaS depth for an obstacle-awareness demo.</strong></p>
-    </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/kimiko-11/turtlebot3-object-follower"><img src="assets/images/projects/turtlebot3-object-follower.png" alt="TurtleBot3 red-object following simulation in Gazebo" width="100%" /></a>
       <h3><a href="https://github.com/kimiko-11/turtlebot3-object-follower">TurtleBot3 Object Follower</a></h3>
       <p><strong>ROS 2 and OpenCV robot that follows a red object in Gazebo.</strong></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kimiko-11/VisionCheck"><img src="assets/images/projects/visioncheck.svg" alt="Metal nut anomaly inspection with a localized defect highlight" width="100%" /></a>
-      <h3><a href="https://github.com/kimiko-11/VisionCheck">VisionCheck</a></h3>
-      <p><strong>PatchCore-based anomaly detection for metal-nut quality inspection.</strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kimiko-11/CalibraX-"><img src="assets/images/calibrax-thumbnail.png" alt="CalibraX LiDAR-camera calibration simulator" width="100%" /></a>
-      <h3><a href="https://github.com/kimiko-11/CalibraX-">CalibraX</a></h3>
-      <p><strong>Interactive LiDAR-camera extrinsic calibration playground.</strong></p>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/kimiko-11/OCR-Based-Document-Understanding-System"><img src="https://raw.githubusercontent.com/kimiko-11/OCR-Based-Document-Understanding-System/main/Screenshot%202026-04-09%20194908.png" alt="Receipt image annotated with OCR-detected fields and bounding boxes" height="200" /></a>
+      <h3><a href="https://github.com/kimiko-11/OCR-Based-Document-Understanding-System">OCR Document Understanding</a></h3>
+      <p><strong>Extracts structured information from receipts with computer vision and OCR.</strong></p>
     </td>
   </tr>
 </table>
