@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101b2c"/>
+      <stop offset="1" stop-color="#263b52"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dce5ec"/>
+      <stop offset=".5" stop-color="#8798a7"/>
+      <stop offset="1" stop-color="#e4ebf0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="420" rx="24" fill="url(#bg)"/>
+  <text x="48" y="58" font-family="Arial,sans-serif" font-size="20" letter-spacing="4" fill="#9bd9dc">VISIONCHECK / INDUSTRIAL INSPECTION</text>
+  <rect x="48" y="90" width="510" height="276" rx="18" fill="#eaf0f3"/>
+  <path d="M173 166a112 112 0 1 1 0 124h-34a146 146 0 1 0 0-124z" fill="url(#metal)" stroke="#667987" stroke-width="4"/>
+  <path d="M258 188a58 58 0 1 1 0 80h-33a91 91 0 1 0 0-80z" fill="#30465a" stroke="#718493" stroke-width="3"/>
+  <path d="M351 172l19 11-13 18 18 14-17 15 11 19-24 8-7-22 12-19-14-20z" fill="#ff7043"/>
+  <circle cx="360" cy="214" r="52" fill="none" stroke="#ff7043" stroke-width="5" stroke-dasharray="8 8"/>
+  <path d="M409 214h115" stroke="#ff7043" stroke-width="4"/>
+  <circle cx="524" cy="214" r="7" fill="#ff7043"/>
+  <rect x="594" y="105" width="258" height="246" rx="18" fill="#17283a" stroke="#39536b" stroke-width="2"/>
+  <text x="622" y="151" font-family="Arial,sans-serif" font-size="18" fill="#b9c9d6">PATCHCORE RESULT</text>
+  <text x="622" y="216" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#ff8060">FAIL</text>
+  <text x="622" y="251" font-family="Arial,sans-serif" font-size="17" fill="#b9c9d6">Anomaly detected</text>
+  <rect x="622" y="278" width="201" height="10" rx="5" fill="#38536a"/>
+  <rect x="622" y="278" width="158" height="10" rx="5" fill="#ff7043"/>
+  <text x="622" y="322" font-family="Arial,sans-serif" font-size="16" fill="#b9c9d6">Image score + defect localization</text>
+</svg>
