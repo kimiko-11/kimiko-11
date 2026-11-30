@@ -17,8 +17,6 @@
   <img src="https://img.shields.io/badge/CGPA-9.55-2ea44f?style=flat" />
 </p>
 
----
-
 </div>
 
 ## About Me
@@ -29,13 +27,9 @@ I learn by building—from real-time vision systems to ROS 2 nodes. Passionate a
 
 **Currently exploring:** robot perception, deep learning for vision, autonomous systems, and embedded AI.
 
----
-
 ## What I'm Exploring
 
-Computer vision · ROS 2 · Edge AI
-
----
+I’m fascinated by how robots turn raw sensor data into a useful understanding of the world. I’m exploring computer vision, ROS 2, sensor fusion, and edge AI through hands-on projects—from aligning LiDAR and camera frames to experimenting with vision on small devices. My goal is to build perception systems that work beyond the demo and hold up in the real world.
 
 ## Projects
 
@@ -49,8 +43,6 @@ An interactive Streamlit playground for learning how LiDAR and camera coordinate
 
 **Built with:** Python · Streamlit · NumPy · SciPy · Plotly<br>
 [Open the simulator](https://calibraxdiy.streamlit.app/) · [View the source](https://github.com/kimiko-11/CalibraX-)
-
----
 
 ## Tech Stack
 
@@ -91,12 +83,6 @@ An interactive Streamlit playground for learning how LiDAR and camera coordinate
 ![ESP8266](https://img.shields.io/badge/ESP8266-000000?style=flat-square&logo=espressif&logoColor=white)
 ![Electronics_Prototyping](https://img.shields.io/badge/Electronics_Prototyping-607D8B?style=flat-square)
 ![Onshape](https://img.shields.io/badge/Onshape-CAD-1B5FAA?style=flat-square&logo=onshape&logoColor=white)
-
----
-
-
-
----
 
 ## Have an Interesting Problem?
 
