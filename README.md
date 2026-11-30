@@ -31,11 +31,9 @@ I learn by building—from real-time vision systems to ROS 2 nodes. Passionate a
 
 ---
 
-## Learning Direction
+## What I'm Exploring
 
-```
-Computer Vision  →  Deep Learning  →  ROS 2  →  Robotics  →  Perception
-```
+Computer vision · ROS 2 · Edge AI
 
 ---
 
@@ -100,9 +98,10 @@ An interactive Streamlit playground for learning how LiDAR and camera coordinate
 
 ---
 
-## Get in Touch
+## Have an Interesting Problem?
 
-📧 **Email:** [hellokimaya@gmail.com](mailto:hellokimaya@gmail.com)  
-🔗 **GitHub:** [kimiko-11](https://github.com/kimiko-11)
+Let's talk robotics, perception, or collaboration.
+
+[Email me](mailto:hellokimaya@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/kimaya-chavan/)
 
 </div>
