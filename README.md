@@ -38,9 +38,10 @@ I’m exploring computer vision, ROS 2, sensor fusion, and edge AI through hands
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/kimiko-11/CalibraX-"><img src="assets/images/calibrax-thumbnail.png" alt="CalibraX LiDAR-camera calibration simulator" width="100%" /></a>
-      <h3><a href="https://github.com/kimiko-11/CalibraX-">CalibraX</a></h3>
+      <a href="https://calibraxdiy.streamlit.app/"><img src="assets/images/calibrax-thumbnail.png" alt="CalibraX LiDAR-camera calibration simulator" width="100%" /></a>
+      <h3><a href="https://calibraxdiy.streamlit.app/">CalibraX</a></h3>
       <p><strong>Interactive LiDAR-camera extrinsic calibration playground.</strong></p>
+      <p><a href="https://calibraxdiy.streamlit.app/">Open live app</a> · <a href="https://github.com/kimiko-11/CalibraX-">Source code</a></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/kimiko-11/turtlebot3-object-follower"><img src="assets/images/projects/turtlebot3-object-follower.png" alt="TurtleBot3 red-object following simulation in Gazebo" width="100%" /></a>
@@ -75,25 +76,25 @@ I’m exploring computer vision, ROS 2, sensor fusion, and edge AI through hands
 ![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 **AI & Deep Learning:**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 
 **Tools & Infrastructure:**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![VS_Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![HiveMQ](https://img.shields.io/badge/HiveMQ-FFC000?style=flat-square)
-![WiFiManager](https://img.shields.io/badge/WiFiManager-00897B?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+![VS_Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![HiveMQ](https://img.shields.io/badge/HiveMQ-FFC000?style=flat)
+![WiFiManager](https://img.shields.io/badge/WiFiManager-00897B?style=flat)
 
 **Hardware & Design:**
-![Raspberry_Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![ESP8266](https://img.shields.io/badge/ESP8266-000000?style=flat-square&logo=espressif&logoColor=white)
-![Electronics_Prototyping](https://img.shields.io/badge/Electronics_Prototyping-607D8B?style=flat-square)
-![Onshape](https://img.shields.io/badge/Onshape-CAD-1B5FAA?style=flat-square&logo=onshape&logoColor=white)
+![Raspberry_Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat&logo=raspberrypi&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
+![ESP8266](https://img.shields.io/badge/ESP8266-000000?style=flat&logo=espressif&logoColor=white)
+![Electronics_Prototyping](https://img.shields.io/badge/Electronics_Prototyping-607D8B?style=flat)
+![Onshape](https://img.shields.io/badge/Onshape-CAD-1B5FAA?style=flat&logo=onshape&logoColor=white)
 
 ## Have an Interesting Problem?
 
