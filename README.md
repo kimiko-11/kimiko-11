@@ -21,7 +21,7 @@
 
 ## About Me
 
-### Final-year AI & Data Science student building toward robotics perception.
+### Final-year B.tech AI & Data Science student building toward robotics perception.
 
 I learn by building—from real-time vision systems to ROS 2 nodes—bridging computer vision and robotics.
 
