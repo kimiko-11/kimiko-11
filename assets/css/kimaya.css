@@ -356,6 +356,26 @@ h1, h2, h3,
   transform: translateY(-1px);
 }
 
+.kc-resume__preview {
+  margin-top: 28px;
+  overflow: hidden;
+  border: 1px solid var(--kc-border);
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 16px 40px rgba(48, 44, 41, 0.1);
+}
+
+.kc-resume__preview iframe {
+  display: block;
+  width: 100%;
+  height: 1050px;
+  border: 0;
+}
+
+@media (max-width: 560px) {
+  .kc-resume__preview iframe { height: 780px; }
+}
+
 /* Selected work strip (homepage) */
 
 .kc-selected {
